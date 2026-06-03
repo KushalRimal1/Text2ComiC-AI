@@ -160,7 +160,7 @@ TEXT2COMIC.AI/
 
 (Modify as needed)
 
-- Aanand Rimal — Developer
+- Kusal Rimal — Developer
 - Contributors — AI + UI/UX
 
 ---
