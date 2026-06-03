@@ -1,0 +1,104 @@
+# =====================================
+#       GLOBAL / COMMON IGNORES
+# =====================================
+
+# Environment Files
+.env
+.env.*
+*.env
+
+# OS Files
+.DS_Store
+Thumbs.db
+
+# IDE / Editor
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+
+# Logs
+*.log
+logs/
+
+# =====================================
+#       FRONTEND (Next.js)
+# =====================================
+
+# Node Modules
+node_modules/
+
+# Next.js Build
+.next/
+out/
+dist/
+.next/cache/
+
+# npm / yarn
+package-lock.json
+yarn.lock
+pnpm-lock.yaml
+
+# Typescript build info
+*.tsbuildinfo
+
+# Static exports
+export/
+
+# Local environment
+.env.local
+.env.development.local
+.env.production.local
+.env.test.local
+
+# =====================================
+#       BACKEND (Python / Flask)
+# =====================================
+
+# Virtual Environments
+venv/
+env/
+.venv/
+ENV/
+
+# Python bytecode
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Flask instance folder
+instance/
+
+# Python cache
+.pytest_cache/
+.mypy_cache/
+
+# SQLite / DB files
+*.db
+*.sqlite3
+
+# Generated / Uploaded files
+uploads/
+generated/
+static/generated/
+output/
+
+# Build & Packaging
+build/
+dist/
+*.egg-info/
+.eggs/
+
+# Pip metadata
+pip-wheel-metadata/
+pip-log.txt
+
+# =====================================
+#       OPTIONAL (remove if needed)
+# =====================================
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Lint caches
+.eslintcache
